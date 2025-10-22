@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Nazim Translate</string>
+    <!-- Replace VOTRE_CLE_ICI with your OpenAI API key (sk-...) -->
+    <string name="openai_api_key"></string>
+</resources>
